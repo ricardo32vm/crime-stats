@@ -1,0 +1,16 @@
+[general]
+name=Crime Stats CBA
+qgisMinimumVersion=3.16
+description=Análisis estadístico de delitos para la Policía de la Provincia de Córdoba. Incluye análisis aorístico, test WDD, SPPT, series temporales y estadísticas exactas por día de semana.
+version=1.0.0
+author=Ricardo Luis Castro - UNVM
+email=rcastro@unvm.edu.ar
+about=Plugin de estadística criminológica adaptado para datos DPAD de la Provincia de Córdoba. Basado en metodología de Andrew Wheeler (crimepy). Módulos: Análisis Aorístico (distribución temporal de delitos con horario incierto), Test WDD (evaluación de intervenciones policiales), SPPT (comparación espacial pre/post), Series Temporales (monitoreo YTD y tendencias semanales), Estadística Exacta por Día.
+tracker=https://github.com/rcastro/crime-stats-cba/issues
+repository=https://github.com/rcastro/crime-stats-cba
+tags=crimen,estadistica,analisis,policia,cordoba,aoristic,wdd,sppt
+homepage=https://unvm.edu.ar
+category=Plugins
+icon=resources/icon.png
+experimental=False
+deprecated=False
